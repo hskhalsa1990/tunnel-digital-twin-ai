@@ -1,0 +1,4 @@
+:root { color-scheme: dark; }
+body { margin: 0; padding: 16px; background: #0d1117; color: #e6edf3; font-family: system-ui, sans-serif; text-align: center; }
+canvas { max-width: 100%; border: 1px solid #30363d; border-radius: 12px; touch-action: none; }
+#status.alert { color: #ff6b6b; font-weight: bold; }

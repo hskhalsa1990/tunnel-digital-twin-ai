@@ -1,0 +1,23 @@
+{
+ "metrics": {
+  "Random forest": {
+   "accuracy": 0.991,
+   "f1": 0.941
+  },
+  "Isolation forest": {
+   "accuracy": 0.963,
+   "f1": 0.767
+  },
+  "Crack neural net": {
+   "accuracy": 0.993,
+   "f1": 0.992
+  }
+ },
+ "importance": {
+  "strain_ue": 0.303,
+  "vibration_mms": 0.276,
+  "temp_c": 0.008,
+  "humidity_pct": 0.024,
+  "settlement_mm": 0.389
+ }
+}
